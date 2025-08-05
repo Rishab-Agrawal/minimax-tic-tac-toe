@@ -1,0 +1,20 @@
+# === OS-specific ===
+.DS_Store
+Thumbs.db
+
+# === IDE settings ===
+.vscode/
+.idea/
+*.swp
+
+# === Compiler-generated files ===
+*.out
+*.o
+*.exe
+*.obj
+*.dll
+*.a
+*.so
+
+# === Backup files ===
+*~
